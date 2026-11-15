@@ -6,6 +6,9 @@ Legendary Edition builds on work by many people in the Mari0 and Mari0 AE commun
 
 * **LukeManiac**: creator of Legendary Edition
 * **WilliamFrog**: improved Yoshi walk cycle
+* **Claude**: development help, including the whole minigames feature (made with Claude Opus 5.5)
+* **Grok**: development help
+* **GitHub Copilot**: development help
 
 ## Mari0 and Mari0 AE
 
@@ -40,10 +43,6 @@ The in-source credit notice is in the comments of `main.lua`.
 ## Languages
 
 The game ships with English, English V2, Español, Português, Esperanto, Русский and Türkçe.
-
-## Tools
-
-Parts of the mod were made with help from Claude, Grok and GitHub Copilot. The minigames feature was made with Claude Opus 5.5.
 
 ## Disclaimer
 

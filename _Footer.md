@@ -1,1 +1,0 @@
-Mari0 AE: Legendary Edition by LukeManiac · Mari0 AE v13.2 · LÖVE 11.5 · [Repository](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod) · [Releases](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases)
